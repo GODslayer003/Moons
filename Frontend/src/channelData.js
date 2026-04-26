@@ -1,0 +1,61 @@
+import { FiBookOpen, FiCamera, FiMessageSquare, FiMonitor, FiPenTool, FiUsers } from "react-icons/fi";
+
+export const channels = [
+  {
+    slug: "tbb",
+    name: "The Battle Begins",
+    category: "Novel Channel",
+    icon: FiBookOpen,
+    path: "/channels/tbb/chapters",
+    summary: "Original chapter-based novel updates, character drops, and discussion threads.",
+    highlights: ["Weekly chapter posts", "Character lore", "Story recap sessions"],
+  },
+  {
+    slug: "novelden",
+    name: "NovelDen",
+    category: "Novel Channel",
+    icon: FiBookOpen,
+    summary: "Reader-first space for mini-stories, writing prompts, and feedback rounds.",
+    highlights: ["Reader polls", "Writing challenges", "Community reviews"],
+  },
+  {
+    slug: "gaming-channel",
+    name: "Gaming Channel",
+    category: "Gaming",
+    icon: FiMonitor,
+    summary: "Party queues, clips, scoreboards, and nightly game sessions.",
+    highlights: ["Open squads", "Tournament updates", "Voice match rooms"],
+  },
+  {
+    slug: "creativity-channel",
+    name: "Creativity Channel",
+    category: "Creativity",
+    icon: FiPenTool,
+    summary: "Artwork, edits, designs, and creator showcase drops.",
+    highlights: ["Art feedback", "Design showcase", "Creator collabs"],
+  },
+  {
+    slug: "manhwa-manga-channel",
+    name: "Manhwa/Manga Channel",
+    category: "Reading",
+    icon: FiMessageSquare,
+    summary: "Recommendations, chapter reactions, and spoiler-safe discussions.",
+    highlights: ["Series recommendations", "Chapter reactions", "Top picks archive"],
+  },
+  {
+    slug: "events-channel",
+    name: "Events Channel",
+    category: "Community Events",
+    icon: FiCamera,
+    summary: "Event announcements, countdowns, schedules, and recap posts.",
+    highlights: ["Live event schedule", "Host announcements", "Event highlights"],
+  },
+  {
+    slug: "community-channel",
+    name: "Community Channel",
+    category: "General",
+    icon: FiUsers,
+    summary: "Daily chats, welcome threads, and all-community updates.",
+    highlights: ["Welcome hub", "Daily chat", "Community notices"],
+  },
+];
